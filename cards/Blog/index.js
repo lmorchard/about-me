@@ -2,7 +2,7 @@ import { html } from '../../lib/html.js';
 import Card from '../../templates/Card.js';
 
 export default (props) => {
-  const { posts, siteTitle, baseURL } = props;
+  const { posts = [], siteTitle, baseURL } = props;
   const maxItems = props.maxItems || 9;
 
   return Card(
@@ -11,7 +11,7 @@ export default (props) => {
       <h3>Blog (<a rel="me" href=${baseURL}>${siteTitle}</a>)</h3>
       <section>
         <ul>
-          ${posts
+          ${(posts || [])
             .slice(0, maxItems)
             .map((post, idx) => renderPost(post, baseURL, idx))}
         </ul>

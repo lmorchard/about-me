@@ -42,7 +42,7 @@ export default {
     Blog: {
       siteTitle: 'blog.lmorchard.com',
       baseURL: 'https://blog.lmorchard.com',
-      indexURL: 'https://blog.lmorchard.com/index.json',
+      feedURL: 'https://blog.lmorchard.com/index.rss',
     },
     Links: {
       component: 'Feed',
