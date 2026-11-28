@@ -47,8 +47,8 @@ export default {
     Links: {
       component: 'Feed',
       title: 'Links',
-      link: 'https://links.lmorchard.com/bookmarks/shared',
-      feedUrls: ['https://links.lmorchard.com/feeds/shared'],
+      link: 'https://links.lmorchard.com/',
+      feedUrls: ['https://links.lmorchard.com/feed.xml'],
     },
     Fediverse: {
       component: 'Feed',
